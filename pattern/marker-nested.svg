@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#ffffff"/>
+  <image x="20" y="20" width="64" height="64" href="marker-control.png" xlink:href="marker-control.png"/>
+  <text x="20" y="120" font-family="Arial" font-size="14" fill="#0b2a6b">nested own image</text>
+  <text x="20" y="145" font-family="Arial" font-size="12" fill="#0b2a6b">bing-pattern-hunt-20261220-a</text>
+</svg>
